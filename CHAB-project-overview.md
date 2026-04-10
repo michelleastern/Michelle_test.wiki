@@ -1,3 +1,3 @@
 ## Details
-* -CHABBERs
-* -BABBERs
+* CHABBERs
+* BABBERs
